@@ -147,4 +147,4 @@ multi-omics, and computational drug discovery.
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--5905--3260-green?logo=orcid)](https://orcid.org/0009-0000-5905-3260)
 
-[![Zenodo](https://img.shields.io/badge/Zenodo-Preprint-blue?logo=zenodo)](https://doi.org/10.5281/zenodo.23642605)
+[![Academic Email](https://img.shields.io/badge/Academic_Email-Contact-red?logo=gmail)](mailto:ktafesh@gstd.sci.cu.edu.eg)
