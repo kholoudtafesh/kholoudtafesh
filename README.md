@@ -103,8 +103,9 @@ with bioinformatics and multi-omics analysis.
 
 ### Preprint
 
-**Transparent target prioritization in Leishmania major
-and a fully auditable AutoDock Vina workflow**
+**Transparent target prioritization in Leishmania major and a fully 
+auditable AutoDock Vina workflow for the platelet-activating factor acetylhydrolase 
+LmjF.35.3020 (UniProt E9AFC6)**
 
 First Author & Work Package Leader
 
@@ -112,9 +113,8 @@ First Author & Work Package Leader
 
 ### Manuscript Under Review
 
-**Non-Coding RNAs in the Hepatocellular Carcinoma
-Microenvironment: From Exosomal Messengers to
-Architects of Immune Evasion**
+**Non-Coding RNAs in the Hepatocellular Carcinoma 
+Microenvironment: From Exosomal Messengers to Architects of Immune Evasion**
 
 First Author
 
